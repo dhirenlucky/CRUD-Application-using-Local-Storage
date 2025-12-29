@@ -1,0 +1,28 @@
+.gallery {
+    width: 30vw;
+    height: 50vh;
+    border: 1px solid black;
+}
+
+.viewport {
+    height: 100vh;
+}
+
+button {
+    width: 50px;
+    height: 60px;
+    padding: 0;
+    border-radius: 50% !important;
+}
+
+img {
+    height: 60%;
+    object-fit: cover;
+    object-position: top;
+    margin-bottom: 1vh;
+}
+
+p {
+    text-align: center;
+    font-weight: bold;
+}

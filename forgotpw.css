@@ -1,0 +1,30 @@
+.content {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: gainsboro;
+}
+
+.emailbox {
+    width: 30vw;
+    height: 30vh;
+    justify-content: space-evenly;
+    align-items: center;
+    border-radius: 5px;
+    background-color: white;
+}
+
+
+input {
+    width: 85%;
+    height: 6vh;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+
+button {
+    width: 85%;
+}

@@ -1,0 +1,37 @@
+[
+    {
+        "img": "https://plus.unsplash.com/premium_photo-1689530775582-83b8abdb5020?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cmFuZG9tJTIwcGVyc29ufGVufDB8fDB8fHww",
+        "name": "Name: Peter Williams",
+        "designation": "Designation: Assistant Manager",
+        "project": "Project: Alpha",
+        "yearofExperience": "Experience: 7"
+    },
+    {
+        "img": "https://t4.ftcdn.net/jpg/11/57/96/41/360_F_1157964172_0yMki0fAGPioGkpwJOb6VQl7YWBXwEd9.jpg",
+        "name": "Name: Rony Robert",
+        "designation": "Designation: Senior Developer",
+        "project": "Project: Aaron",
+        "yearofExperience": "Experience: 3"
+    },
+    {
+        "img": "https://img.freepik.com/free-photo/people-working-as-team-company_23-2149136890.jpg?semt=ais_hybrid&w=740&q=80",
+        "name": "Name: Sam Watson",
+        "designation": "Designation: Business Analyst",
+        "project": "Project: Gama",
+        "yearofExperience": "Experience: 4"
+    },
+    {
+        "img": "https://media.gettyimages.com/id/1752533660/video/happy-worker-and-face-of-business-asian-man-in-office-with-pride-confidence-and-ambition-in.jpg?s=640x640&k=20&c=FPPyepfVwPRmGudzLY-RkfVPiT1lPE_wBZ2WQZVGUOM=",
+        "name": "Name: Vivian Rons",
+        "designation": "Designation: Junior Developer",
+        "project": "Project: Lenovo",
+        "yearofExperience": "Experience: 2"
+    },
+    {
+        "img": "https://www.shutterstock.com/image-photo/cheerful-handsome-young-african-american-260nw-2566358183.jpg",
+        "name": "Name: Paul Thomas",
+        "designation": "Designation: Senior Manager",
+        "project": "Project: Beta",
+        "yearofExperience": "Experience: 8"
+    }
+]
